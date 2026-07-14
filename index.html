@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taquería El Sol</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; color: #2b2118; background: #fff8f0; line-height: 1.6; }
+    .hero { background: linear-gradient(135deg, #d94f04, #f2a03d); color: #fff; text-align: center; padding: 90px 20px; }
+    .hero h1 { font-size: 3rem; letter-spacing: -1px; }
+    .hero p { font-size: 1.25rem; margin-top: 10px; opacity: .95; }
+    .btn { display: inline-block; margin-top: 26px; background: #2b2118; color: #fff; padding: 14px 32px; border-radius: 40px; text-decoration: none; font-weight: 600; }
+    section { max-width: 760px; margin: 0 auto; padding: 60px 20px; }
+    h2 { font-size: 2rem; margin-bottom: 24px; color: #d94f04; }
+    .menu { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .item { background: #fff; border: 1px solid #f0e0cf; border-radius: 14px; padding: 18px; }
+    .item h3 { font-size: 1.1rem; }
+    .item span { color: #d94f04; font-weight: 700; }
+    .info { text-align: center; background: #2b2118; color: #fff; padding: 50px 20px; }
+    .info p { margin: 6px 0; }
+    footer { text-align: center; padding: 24px; font-size: .85rem; color: #9a8a78; }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <h1>🌮 Taquería El Sol</h1>
+    <p>Fresh, handmade tacos in the heart of the city</p>
+    <a class="btn" href="#menu">See the menu</a>
+  </div>
+
+  <section id="menu">
+    <h2>Our Favorites</h2>
+    <div class="menu">
+      <div class="item"><h3>Al Pastor <span>$3.50</span></h3><p>Marinated pork, pineapple, cilantro.</p></div>
+      <div class="item"><h3>Carne Asada <span>$3.75</span></h3><p>Grilled steak, onions, salsa verde.</p></div>
+      <div class="item"><h3>Pollo <span>$3.25</span></h3><p>Citrus-grilled chicken, fresh lime.</p></div>
+      <div class="item"><h3>Veggie <span>$3.00</span></h3><p>Roasted peppers, beans, queso fresco.</p></div>
+    </div>
+  </section>
+
+  <div class="info">
+    <p><strong>Open Daily</strong> · 11am – 10pm</p>
+    <p>123 Market Street · (555) 012-3456</p>
+  </div>
+
+  <footer>Built with GitHub Pages · Demo site</footer>
+</body>
+</html>
